@@ -1,0 +1,94 @@
+{
+  "cameras": [
+    {
+      "id": "a1b2",
+      "model": "Canon EOS R5",
+      "type": "Mirrorless",
+      "resolutionMpx": 45,
+      "stock": 5,
+      "onSale": true,
+      "description": "Cámara profesional de formato completo con video 8K y enfoque automático de seguimiento ocular de alta velocidad."
+    },
+    {
+      "id": "c3d4",
+      "model": "Nikon D850",
+      "type": "DSLR",
+      "resolutionMpx": 45.7,
+      "stock": 2,
+      "onSale": false,
+      "description": "Una DSLR versátil que combina resolución extrema con velocidad, ideal para fotografía de naturaleza y eventos."
+    },
+    {
+      "id": "e5f6",
+      "model": "Sony Alpha a7 IV",
+      "type": "Mirrorless",
+      "resolutionMpx": 33,
+      "stock": 8,
+      "onSale": true,
+      "description": "El estándar híbrido para fotografía y video con un sensor Exmor R y procesador BIONZ XR de última generación."
+    },
+    {
+      "id": "g7h8",
+      "model": "Fujifilm X100V",
+      "type": "Compacta",
+      "resolutionMpx": 26.1,
+      "stock": 0,
+      "onSale": false,
+      "description": "Cámara compacta premium con lente fijo de 23mm, diseño retro y el famoso visor híbrido de Fujifilm."
+    },
+    {
+      "id": "i9j0",
+      "model": "Panasonic Lumix GH6",
+      "type": "Mirrorless",
+      "resolutionMpx": 25.2,
+      "stock": 4,
+      "onSale": true,
+      "description": "Optimizado para video profesional, ofrece grabación interna en ProRes y un sistema de estabilización líder."
+    },
+    {
+      "id": "k1l2",
+      "model": "Ricoh GR III",
+      "type": "Compacta",
+      "resolutionMpx": 24.2,
+      "stock": 12,
+      "onSale": false,
+      "description": "La cámara definitiva para fotografía callejera: pequeña, rápida y con una calidad de imagen sorprendente."
+    },
+    {
+      "id": "m3n4",
+      "model": "Pentax K-3 Mark III",
+      "type": "DSLR",
+      "resolutionMpx": 25.7,
+      "stock": 3,
+      "onSale": false,
+      "description": "Diseño clásico DSLR con un visor óptico excepcional y construcción robusta a prueba de clima."
+    },
+    {
+      "id": "o5p6",
+      "model": "Sony ZV-1",
+      "type": "Compacta",
+      "resolutionMpx": 20.1,
+      "stock": 15,
+      "onSale": true,
+      "description": "Diseñada específicamente para vlogging con pantalla articulada, micrófono direccional y enfoque ultra rápido."
+    },
+    {
+      "id": "s9t0",
+      "model": "Olympus OM-D E-M10 IV",
+      "type": "Mirrorless",
+      "resolutionMpx": 20.3,
+      "stock": 10,
+      "onSale": true,
+      "description": "Compacta y ligera, perfecta para viajes con estabilización de 5 ejes y una gran variedad de filtros creativos."
+    },
+    {
+      "id": "6bf8",
+      "model": "dsadasda",
+      "type": "Mirrorless",
+      "resolutionMpx": 12,
+      "stock": "12",
+      "onSale": true,
+      "description": "dasdasdda"
+    }
+  ]
+}

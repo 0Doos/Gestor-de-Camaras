@@ -1,0 +1,23 @@
+<div class="cuerpo">
+    <h1>{{camara()?.model}}</h1>
+    <h2>Descripcion</h2>
+    <p>{{camara()?.description}}</p>
+    <h3>Descripcion</h3>
+    <p>Tipo: {{camara()?.type}}</p>
+    <p>Resolucion: {{camara()?.resolutionMpx}}</p>
+    <p>Stock: {{camara()?.stock}}</p>
+    @if (camara()?.onSale) {
+        <h4>En Promocion!!</h4>
+    }
+    <div class="botones">
+        <button [disabled]="isEdit==true" (click)="eliminar()">Eliminar</button>
+        <button (click)="isEdit=!isEdit">Editar</button>
+    </div>
+    
+    @if (isEdit) {
+        <app-agregar-camaras
+        [camaraID]="camara()?.id!"
+        (sig1)="edicionFinalizada()"
+        ></app-agregar-camaras>
+    }
+</div>

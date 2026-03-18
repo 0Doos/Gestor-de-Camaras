@@ -1,0 +1,27 @@
+.cuerpo{
+    display: grid;
+    margin: auto;
+    justify-content: center;
+    border:  solid black;
+    width: 660px;
+    border-radius: 20px;
+    padding: 40px;
+}
+h1,h2,h3,h4{
+    display: grid;
+    justify-content: center;
+    margin: 10px;
+}
+p{
+    display: grid;
+    justify-content: center;
+    width: 400px;
+}
+.botones{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+    gap: 50px;
+    
+    height: 25px;
+}

@@ -1,0 +1,24 @@
+<div class="cuerpo">
+    <h1>Nuestras Camaras</h1>
+    <div class="botones">
+        <button (click)="tipoOrden=''">Todos los tipos</button>
+        <button (click)="tipoOrden='m'">Mirrorless</button>
+        <button (click)="tipoOrden='d'">DSLR</button>
+        <button (click)="tipoOrden='c'">Compacta</button>
+    </div>
+    <div class="marco">
+        <ul>
+    
+                 @for (item of cargarCamaras(); track $index) {
+                    <li>
+                        <p>Nombre: {{item.model}}|tipo: {{item.type}}|Resolucion: {{item.resolutionMpx}}</p>
+                        <a [routerLink]="['detalle',item.id]">ver mas  (&RightArrow;)</a>
+                    </li>
+
+                }
+            
+        </ul>
+       
+    </div>
+    
+</div>

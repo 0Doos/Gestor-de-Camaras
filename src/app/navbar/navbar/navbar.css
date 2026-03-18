@@ -1,0 +1,12 @@
+
+div{
+    display: flex;
+    padding: 20px;
+    margin: 0;
+    justify-content: end;
+    background-color: var(--background-lighter-color);
+}
+a{
+    text-decoration: none;
+    margin: 10px;
+}

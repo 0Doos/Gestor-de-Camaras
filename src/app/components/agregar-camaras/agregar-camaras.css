@@ -1,0 +1,26 @@
+div{
+    display: grid;
+    margin: 20px;
+    justify-content: center;
+    
+}
+h1{
+    display: flex;
+    margin: 20px;
+    justify-content: center;
+}
+form{
+    display: grid;
+    margin: 20px;
+  width: 400px;
+}
+.botones{
+    display: flex;
+
+    
+}
+button{
+    margin: 20px;
+    width: 100px;
+    height: 50px;
+}

@@ -1,0 +1,52 @@
+<div>
+    <h1>Agregar Camara</h1>
+    <form (ngSubmit)="guardar()" [formGroup]="fp">
+        <label for="nombre">Modelo: </label>
+        <input type="text" id="nombre" formControlName="model">
+        @if (fp.controls["model"].getError("required")&&
+                fp.controls["model"].touched) {
+            <p class="error">Error campo requerido</p>
+        }
+        <label for="tipo">Tipo: </label>
+        <select id="tipo" formControlName="type">
+            <option value="Mirrorless">Mirrorless</option>
+            <option value="DSLR">DSLR</option>
+            <option value="Compacta">Compacta</option>
+        </select>
+        @if (fp.controls["type"].getError("required")&&
+                fp.controls["type"].touched) {
+            <p class="error">Error campo requerido</p>
+        }
+        <label for="reso">Resolucion</label>
+        <input type="number" id="reso" formControlName="resolutionMpx">
+        @if (fp.controls["resolutionMpx"].getError("required")&&
+                fp.controls["resolutionMpx"].touched) {
+            <p class="error">Error campo requerido</p>
+        }
+        @if (fp.controls["resolutionMpx"].getError("min")||
+                fp.controls["resolutionMpx"].getError("max")) {
+            <p class="error">error los valores entre 12 y 99</p>
+        }
+        <label for="stk">Stock</label>
+        <input type="text" id="stk" formControlName="stock">
+        @if (fp.controls["stock"].getError("required")&&
+                fp.controls["stock"].touched) {
+            <p class="error">Error campo requerido</p>
+        }
+        @if (fp.controls["stock"].getError("min")) {
+            <p class="error">error el campo no puede ser negativo</p>
+        }
+        <label for="enveta">En venta:</label>
+        <input type="checkbox" id="enveta" formControlName="onSale">
+        <label for="descri">Descripcion</label>
+        <input type="text"  id="descri" formControlName="description">
+        @if (fp.controls["description"].getError("maxlength")) {
+            <p class="error">no mas de 200</p>
+        }
+        <div class="botones">
+            <button [disabled]="fp.invalid">guardar</button>
+            <button (click)="fp.reset()">Limpiar</button>
+        </div>
+        
+    </form>
+</div>
